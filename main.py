@@ -1,0 +1,1 @@
+print ('This is to test the new code editor in GitHub. I hope it works well and is easy to use.')
